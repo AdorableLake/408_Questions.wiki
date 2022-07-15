@@ -1,19 +1,19 @@
 Welcome to the 408_Questions wiki!
 
-Here is _**Data Structure**_ Part:
+# _**Data Structure**_
 
-<details><summary>CLICK ME</summary>
+<details><summary>Catalogue | 目录</summary>
 
 <p>
 
-# Catalogue/目录
-## [Chapter 2](https://github.com/AdorableLake/408_Questions/blob/main/Data_Structure/DS_Wangdao_Correct.md#chapter-2-1)
+
+### [Chapter 2](https://github.com/AdorableLake/408_Questions/blob/main/Data_Structure/DS_Wangdao_Correct.md#chapter-2-1)
 
 [2.2.3](https://github.com/AdorableLake/408_Questions/blob/main/Data_Structure/DS_Wangdao_Correct.md#223-liner-list线性表)
   
 [2.3.7](https://github.com/AdorableLake/408_Questions/blob/main/Data_Structure/DS_Wangdao_Correct.md#237-link-list单链表)
 
-## [Chapter 3](https://github.com/AdorableLake/408_Questions/blob/main/Data_Structure/DS_Wangdao_Correct.md#chapter-3-1)
+### [Chapter 3](https://github.com/AdorableLake/408_Questions/blob/main/Data_Structure/DS_Wangdao_Correct.md#chapter-3-1)
 
 [3.1.4](https://github.com/AdorableLake/408_Questions/blob/main/Data_Structure/DS_Wangdao_Correct.md#314-stack栈)
 
@@ -48,6 +48,17 @@ Here is _**Data Structure**_ Part:
 [6.3.4](https://github.com/AdorableLake/408_Questions/blob/main/Data_Structure/DS_Wangdao_Correct.md#634-traversal-of-graph--图的遍历)
 
 [6.4.6](url)
+
+</p>
+
+</details>
+
+
+# _**Computer Composition**_
+
+<details><summary>Catalogue | 目录</summary>
+
+<p>
 
 </p>
 
