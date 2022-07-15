@@ -23,11 +23,11 @@ Welcome to the 408_Questions wiki!
 
 [3.4.5](https://github.com/AdorableLake/408_Questions/blob/main/Data_Structure/DS_Wangdao_Correct.md#345-martix--number-array--矩阵和数组)
 
-## [Chapter 4](https://github.com/AdorableLake/408_Questions/blob/main/Data_Structure/DS_Wangdao_Correct.md#chapter-4-1)
+### [Chapter 4](https://github.com/AdorableLake/408_Questions/blob/main/Data_Structure/DS_Wangdao_Correct.md#chapter-4-1)
 
 [4.2.4](https://github.com/AdorableLake/408_Questions/blob/main/Data_Structure/DS_Wangdao_Correct.md#424-string串)
 
-## [Chapter 5](https://github.com/AdorableLake/408_Questions/blob/main/Data_Structure/DS_Wangdao_Correct.md#chapter-5-1)
+### [Chapter 5](https://github.com/AdorableLake/408_Questions/blob/main/Data_Structure/DS_Wangdao_Correct.md#chapter-5-1)
 
 [5.1.4](https://github.com/AdorableLake/408_Questions/blob/main/Data_Structure/DS_Wangdao_Correct.md#514-tree--binary-tree--树与二叉树)
 
@@ -39,7 +39,7 @@ Welcome to the 408_Questions wiki!
 
 [5.5.3](https://github.com/AdorableLake/408_Questions/blob/main/Data_Structure/DS_Wangdao_Correct.md#553-huffman-tree-unionfind-sets--哈夫曼树以及并查集)
 
-## [Chapter 6](https://github.com/AdorableLake/408_Questions/blob/main/Data_Structure/DS_Wangdao_Correct.md#chapter-6-1)
+### [Chapter 6](https://github.com/AdorableLake/408_Questions/blob/main/Data_Structure/DS_Wangdao_Correct.md#chapter-6-1)
 
 [6.1.2](https://github.com/AdorableLake/408_Questions/blob/main/Data_Structure/DS_Wangdao_Correct.md#612--concept-of-graph--图的概念)
 
